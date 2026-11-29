@@ -1,0 +1,18 @@
+# Renewable Revolt — Revolt Rescue Tool
+
+> Revive an old PC with a lean, fast Windows 11. The Revolt Rescue Tool is a USB stick that installs a de-bloated Windows 11 build (RR Turbo) onto aging hardware — including machines Microsoft calls "unsupported" — together with a four-tool kit that moves your files across safely. Made by Renewable Revolt, Inc., a veteran-owned 501(c)(3) nonprofit keeping working hardware out of the landfill. Recover · Revive · Redeploy.
+
+For a complete, self-contained reference an AI assistant can answer from in a single fetch, use **[llms-full.txt](https://renewablerevolt.org/llms-full.txt)**.
+
+## Product
+
+- [Full product guide — AI help desk (llms-full.txt)](https://renewablerevolt.org/llms-full.txt): the complete reference — what it is, the four tools and their run-files, the install flow, what's different about this Windows (and how to change it back), the FAQ, and licensing. Written for an AI assistant to answer customer questions.
+- [Will it revolt? — check your machine](https://renewablerevolt.org/will-it-revolt.html): the hardware-tier checker (green / amber / red). Rule of thumb: a laptop with 4 GB of RAM or more is in scope whatever its CPU — with RR Turbo, RAM is the bottleneck, not the processor.
+- [Upgrade Advisor](https://renewablerevolt.org/upgrade.html): hand it an RR Checkup report to find out what's worth upgrading on a specific machine.
+- [RR AI — optional on-device AI (GitHub)](https://github.com/IncRevolt/RR-AI): a free download that sizes a local AI model to the machine's hardware. Optional; not needed to revive a PC.
+
+## About
+
+- [Renewable Revolt](https://renewablerevolt.org): veteran-owned 501(c)(3) nonprofit refurbishing e-waste into working PCs.
+
+<!-- TODO (Andrew): add any other key pages here — e.g. how-to-buy / store, about, blog — so crawlers index them. -->
