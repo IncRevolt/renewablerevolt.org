@@ -1,0 +1,16 @@
+# renewablerevolt.org
+# Veteran-owned 501(c)(3) · recover · revive · redeploy
+
+User-agent: *
+Allow: /
+
+# Housekeeping files, not pages — keep them out of search results
+Disallow: /CHANGELOG.md
+Disallow: /RR-Upgrade-Advisor-prompts.md
+
+Sitemap: https://renewablerevolt.org/sitemap.xml
+
+# AI assistants & crawlers — the Revolt Rescue Tool help desk is hosted as a
+# standalone, bot-readable HTML page (canonical; listed in sitemap.xml):
+#   https://renewablerevolt.org/rescue-tool-guide.html
+# Plain-text mirror (llms.txt convention): /llms.txt · /llms-full.txt
