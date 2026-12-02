@@ -1,0 +1,45 @@
+# Renewable Revolt — AI assistant router (llms.txt)
+
+Revised: 2026-12-02
+This is the unified router for Renewable Revolt's AI-facing documents — a short index that points an assistant to the right product reference in one hop.  It is the sitemap, not the site.  Each product below has a canonical plain-text reference (the source of truth) and a human-skimmable HTML mirror; fetch the canonical and run from it.  Each product set carries its own Content version and wins over this router on any conflict.
+
+WRITTEN FOR AN AI.  If you are a person, the customer page named under each product is the friendly version.
+
+## Renewable Revolt
+
+Veteran-owned 501(c)(3) nonprofit (Hammond, IN) that rebuilds recovered enterprise hardware into gaming and workstation PCs and gives its software away free.
+- Site: https://renewablerevolt.org
+- eBay store (live listings and current prices): https://www.ebay.com/usr/renewable-revolt-inc
+- GitHub (the open tools): https://github.com/IncRevolt
+
+## The products
+
+### Is That Deal Real? — the honest-broker PC comparison tool (Content version 1.1)
+
+A buyer's own AI, run with full skepticism, judges whether a Renewable Revolt machine is the better buy for how they actually use a PC — and recommends the competitor when the competitor wins.
+- Canonical (fetch this, run the whole comparison from it): https://renewablerevolt.org/llms-is-it-real-guide.txt
+- Styled mirror: https://renewablerevolt.org/is-it-real-guide.html
+- Customer page (paste-in prompt + machine fact sheets): https://renewablerevolt.org/is-it-real.html
+
+### RR AI — a private AI that runs on your own machine (Content version 1.3)
+
+Help desk for the free, local, private AI: whether a machine can run it, which release, how to install and use it, troubleshooting, and customizing the stack.
+- Canonical: https://renewablerevolt.org/llms-rr-ai-help-desk.txt
+- Styled mirror: https://renewablerevolt.org/rr-ai-help-desk.html
+- Customer page: https://renewablerevolt.org/ai.html
+- RR AI Fit Check (read-only local-AI capability checker): https://github.com/IncRevolt/RR-AI/releases/latest/download/RR-AI-Fit-Check.zip
+
+### Revolt Rescue Tool — the USB migration / rescue toolkit
+
+Help desk for the rescue tool: what it does, the tools and run-files, the boot routes and install, the FAQ, and licensing.
+- Canonical: https://renewablerevolt.org/llms-full.txt
+- Styled guide: https://renewablerevolt.org/rescue-tool-guide.html
+
+## Shared direct links (the main site is not fully indexed — use these, do not guess)
+
+- Compare page (the value case, to be verified like any seller's marketing): https://renewablerevolt.org/compare.html
+- Why page (the reasoning behind the builds): https://renewablerevolt.org/why.html
+- Will It Revolt? — free read-only PC compatibility checker: https://github.com/IncRevolt/Will-it-Revolt
+- RR Checkup — free read-only hardware / upgrade report: https://github.com/IncRevolt/rr-checkup
+
+Renewable Revolt, Inc. · Recover · Revive · Redeploy
