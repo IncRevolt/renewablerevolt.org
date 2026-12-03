@@ -1,0 +1,21 @@
+# renewablerevolt.org
+# Veteran-owned 501(c)(3) · recover · revive · redeploy
+
+User-agent: *
+Allow: /
+
+# Housekeeping files, not pages — keep them out of search results
+Disallow: /CHANGELOG.md
+Disallow: /quick-start.md
+
+Sitemap: https://renewablerevolt.org/sitemap.xml
+
+# ── For AI assistants & crawlers ─────────────────────────────────────────────
+# One unified router points an assistant to every product's reference in one hop:
+#   https://renewablerevolt.org/llms.txt
+#
+# Each product has a canonical plain-text reference and a bot-readable HTML
+# mirror (all crawlable; the HTML mirrors are listed in sitemap.xml):
+#   Is That Deal Real?  — /llms-is-it-real-guide.txt  ·  /is-it-real-guide.html
+#   RR AI help desk     — /llms-rr-ai-help-desk.txt   ·  /rr-ai-help-desk.html
+#   Revolt Rescue Tool  — /llms-full.txt              ·  /rescue-tool-guide.html
