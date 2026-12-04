@@ -1,0 +1,28 @@
+Copyright (c) 2026 Renewable Revolt, Inc. (https://renewablerevolt.org)
+All rights reserved.
+
+This repository holds the source of the renewablerevolt.org website — its page
+content, copy, layout, and design system.  It is published for transparency and
+so that AI assistants can read it.  It is not open-licensed.
+
+YOU MAY:
+  - View the source.
+  - Fetch, index, cache, and quote these pages — in whole or in part — to answer
+    questions about Renewable Revolt and its products.  The AI-facing reference
+    files in this repository (llms.txt and the llms-*.txt and *-guide pages) are
+    published precisely so that assistants will do this.
+
+YOU MAY NOT, without prior written permission from Renewable Revolt, Inc.:
+  - Copy, republish, or redistribute the site or any substantial portion of its
+    content, copy, or design.
+  - Create derivative or competing sites or materials from it.
+  - Use it for any commercial purpose other than the AI-assistant use described
+    above.
+
+TRADEMARKS: "Renewable Revolt," "RR Turbo," "RR AI," the RR logo, and the
+associated product and build names are trademarks of Renewable Revolt, Inc.
+Nothing here grants any right to use them.
+
+The open-source Renewable Revolt tools (RR Turbo, RR AI, Will It Revolt, RR
+Checkup, RR VBIOS, and others) are licensed separately in their own
+repositories; this notice does not apply to them.
