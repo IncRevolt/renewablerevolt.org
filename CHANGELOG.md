@@ -1,7 +1,7 @@
 # Renewable Revolt — Site Changelog
 
 Record of changes to renewablerevolt.org, newest first.
-Baseline: **v10** (last version deployed to GitHub).
+**Current release:** v27.0.0 — as of v27 this site uses Semantic Versioning (GitHub Release tag `v27.0.0`).  The history below runs back to v10.
 
 ---
 
