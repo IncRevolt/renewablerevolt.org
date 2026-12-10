@@ -5,6 +5,46 @@ Baseline: **v10** (last version deployed to GitHub).
 
 ---
 
+## v27 — 2026-12-09 (surgery · excise the "Is That Deal Real?" agent-comparison apparatus)
+
+Phase 1 of 3.  The agent-facing deal-comparison tooling was steering buyers away from us at
+scale.  An honest agent asked to compare always discounts "used/refurbished" and scores on raw
+spec / frames-per-dollar deltas — the one axis a 2019-GPU refurbished machine structurally
+loses — and it re-frames the whole decision onto frames-per-dollar, turning away even the
+balance-and-longevity buyer who actually fit us.  Indexing made it worse: crawling agents now
+discover the methodology on their own and run it unprompted.  This version removes the
+agent-facing apparatus and keeps the human-facing vapor-pricing content (the "you're being sold
+fear" exposé, the PSU-myth drop-downs, the pricing table, the lineup), de-fanged, until a later
+phase rebuilds a proper market-verification tool.
+
+- **Deleted two files** (`llms-is-it-real-guide.txt`, `is-it-real-guide.html`).  They existed
+  only to let an agent run the comparison; direct requests now 404.
+- **`llms.txt`.**  Removed the entire "Is That Deal Real?" product block — its description, the
+  canonical / styled-mirror guide links, and the customer-page route.  RR AI and Revolt Rescue
+  Tool routing untouched.
+- **`sitemap.xml`.**  Removed the `is-it-real-guide.html` entry.  Kept `is-it-real.html` and
+  bumped its `lastmod` to 2026-12-09 so crawlers re-read the de-fanged page.
+- **`is-it-real.html`.**  Removed the "Don't trust us.  Ask your own AI." section in full (the
+  `#tool` anchor, the neutrality note, the `<pre id="prompt">` block and Copy button); removed
+  the hero "Skip to the deal-check tool ↓" link; removed the now-dead copy-button script (the
+  mobile-menu toggle is kept); reworded the lineup lede off "paste into the prompt above"; and
+  stripped the two methodology URLs out of the top HTML comment, since an agent reading raw HTML
+  could have followed them.  The vapor-pricing sections, PSU-myth drop-downs, pricing table,
+  lineup, and Shop-on-eBay CTA are unchanged — the lineup is now the page's natural close.
+
+*Deploy note:* upload three files (`is-it-real.html`, `llms.txt`, `sitemap.xml`) and make two
+manual deletions in the GitHub web UI (`llms-is-it-real-guide.txt`, `is-it-real-guide.html`).
+GitHub Pages is CDN-fronted — verify in a fresh incognito window on cellular and append
+`?v=check` to force an origin read if a path serves stale.  A stale cache is not a failed deploy.
+
+**Out of scope (phase 2/3):** the replacement market-verification tool and any new agent-facing
+llms context.  No other pages, the shared nav, or the "Is It Real?" nav entry were touched.
+
+**Carried from v26 (still open):** the Price-row + GPU-floor parity on `index.html` /
+`compare.html`, and the RR Turbo canonical-URL pick in the RR AI help-desk pair.
+
+---
+
 ## v26 — 2026-12-02 (field-test fixes · Is That Deal Real? + RR AI help desk)
 
 From the live 6-agent field test (Coffee Lake Gamer vs. two Best Buy Black Friday desktops,

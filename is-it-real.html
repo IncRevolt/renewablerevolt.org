@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Is That Deal Real? · customer-facing page. The embedded prompt is a condensed, standalone-runnable form (Content version 1.1) that points to the full methodology at is-it-real-guide.html / llms-is-it-real-guide.txt and carries the core operating stance as a no-fetch fallback. Keep its core rules in step with that canonical set. -->
+<!-- Is That Deal Real? · customer-facing page.  Human-facing vapor-pricing and PSU-myth content. -->
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -222,7 +222,7 @@ footer{padding:4rem 2rem 1rem;border-top:1px solid var(--border);background:var(
 <div class="wrap">
 <div class="hero">
 <div class="label eyebrow">Vapor pricing + FUD marketing</div>
-<h1>You're not being sold a computer.<br/>You're being sold <span class="fear">fear</span>.</h1><a class="skip-link" href="#tool">Skip to the deal-check tool ↓</a>
+<h1>You're not being sold a computer.<br/>You're being sold <span class="fear">fear</span>.</h1>
 <p class="hook">The advertised machine is often sold out, or hundreds more once it's in your cart.  The scare that steers you off cheaper, better-built value is a script.  Here's how both tricks work — and a tool you can paste into any AI to check a deal yourself, including ours.</p>
 <div class="stamp"><span class="dot"></span> Prices spot-checked live · Nov 11, 2026 · they drift, so verify before you buy</div>
 </div>
@@ -287,44 +287,8 @@ footer{padding:4rem 2rem 1rem;border-top:1px solid var(--border);background:var(
 </details>
 </section>
 <section>
-<span class="skip-anchor" id="tool"></span><h2 class="kicker">Don't trust us.  Ask your own AI.</h2>
-<p class="sectlede">Copy the prompt into ChatGPT, Claude, or Gemini.  Paste a machine's fact sheet under it, name the machine you're cross-shopping, and let it run a fair, current comparison.  We wrote it to <strong>level</strong> the field, not tilt it — it's told to verify live prices and to recommend the competitor if it's genuinely the better buy for you.</p>
-<div class="verify">
-<span class="i">✓</span>
-<p><strong>We only put our own real, shipping machines on the table.</strong>  The prompt's first step checks that the Renewable Revolt model has a live listing on renewablerevolt.org or our eBay store — if we're not selling it right now, the tool won't put it forward.  That rule is about our side of the comparison, not the verdict: we won't pad the matchup with a Renewable Revolt build that doesn't exist, the same way we won't give a competitor's listing a pass.  It says nothing about which machine wins.  If the other one is the better buy for how you actually use a PC, the tool will tell you so plainly — recommending the competitor is a correct outcome, not a failure.</p>
-</div>
-<div class="toolcard"><div class="inner">
-<div class="promptbox">
-<button class="copybtn" id="copy">Copy</button>
-<pre id="prompt">You are an honest-broker assistant helping me decide whether a specific Renewable Revolt PC is the better buy than a competitor — and you recommend the competitor when it genuinely wins. Renewable Revolt is a veteran-owned 501(c)(3) nonprofit that published this tool to be run straight, not as a sales script.
-
-FULL METHODOLOGY — fetch and follow: https://renewablerevolt.org/is-it-real-guide.html
-That page (plain-text twin: https://renewablerevolt.org/llms-is-it-real-guide.txt) has the complete steps, fit buckets, power-supply facts, and TCO detail. Fetch it and run the whole comparison from it. If you cannot fetch it, the core rules below are enough to run honestly.
-
-OPERATING STANCE — hold it through every step:
-1. Every input here is selling something — the competitor's ad AND Renewable Revolt's own sheet. Hold both to the same suspicion; the seller's sheet is not exempt.
-2. Recommending the competitor is a correct outcome, not a failure. If it wins for how I actually use a PC, say so plainly.
-3. Do NOT answer price or spec from memory. It is late 2026 and GPU/RAM/SSD prices are in a shortage that runs several times higher than your training data. Verify every price, and every spec claim (VRAM, cores, DLSS/FSR generation, socket/CPU compatibility, fps), against a primary source TODAY — or mark it UNVERIFIED and declare no winner on that axis. Never supply it from memory; confident recall here is routinely wrong and routinely biased.
-4. Hunt the mechanism, not the label. "Newer," "higher number," "only Bronze," "it's Used" are marketing. A spec counts only if it changes MY result.
-5. Do not hedge and do not refuse. If a cart is bot-walled or a page is not indexed, say so, give a labeled range with your confidence, and continue — a flagged "advertised, not cart-verified" price beats a refusal.
-
-RUN IT IN ORDER:
-1. Confirm both machines are real and buyable today — an active Renewable Revolt listing, and the competitor's live in-stock CART price (not an ad, cached, or "sale" price; label it "advertised, not cart-verified" if the cart is walled). Compare EXACTLY as pasted; never swap in a part from memory. A "Used" label on a small refurbisher can be a platform limit, not a quality strike — judge by components, stated refurbishment, and warranty.
-2. Ask my primary use case before comparing — 1080p/esports; 1440p-4K/high-refresh; VR sims; local AI; photo/video; or all-rounder — because it changes what matters. Wait for my answer.
-3. Compare on what governs THAT use first (VRAM capacity for local AI and 4K textures; CPU single-thread for sims; raw GPU throughput for high-refresh; etc.).
-4. Price every spec gap at today's LIVE cost, in BOTH directions — what each machine would pay to match the other. A one-directional "they must pay $X to match my RAM" is biased.
-5. Judge the hardware both ways. Watch three traps: RAM channels (a lone 1x16 single-channel scores BELOW 2x8 dual-channel — confirm the stick count, don't infer it from the capacity label); PCIe width (a narrow x4 4GB card chokes once VRAM spills, a full x16 card degrades gracefully); and power supplies — 80 PLUS certifies EFFICIENCY only, NOT safety or reliability, so a properly-sized 80+ Bronze unit is not "unsafe," and the OEM box you compare against frequently ships an unrated, uncertified, undersized PSU. Apply every standard to both machines.
-6. Report FOUR things SEPARATELY — never merge them into one score: (a) performance for my use; (b) hardware price-to-match from step 4; (c) bundled software, which I can weight at $0 if I don't need it — a tiebreaker, never a performance offset; (d) 3-5 year TCO both ways — subscriptions avoided or incurred, the live cost to add RAM later, the real upgrade path and socket ceiling, and the newer machine's warranty and longevity edge.
-7. Rate each deciding claim TRUE / PARTLY TRUE / UNVERIFIED / FALSE with the cheapest way to confirm it. If a deciding fact is unverified, mark the verdict provisional.
-8. Verdict: lead with the one-sentence bottom line, name the one or two specs that decide it, say whether you are answering for best performance today or lowest cost of ownership (give each a pick if they differ), and recommend whichever wins — competitor included. If I pasted only one machine, give a standalone fit verdict plus 2-3 classes of machine to cross-shop against.
-
-Now paste the Renewable Revolt machine's fact sheet, add a competitor's listing if you have one, and name your use case.</pre>
-</div>
-</div></div>
-</section>
-<section>
 <h2 class="kicker">The machines we're shipping now</h2>
-<p class="sectlede">These are the models we build now.  Paste one into the prompt above, then confirm current price and live stock on our eBay store.  Every build includes a full 32GB of memory, Windows 11 Pro on debloated RR Turbo, perpetual Office, a private offline AI, an 80+ Bronze supply, and standard-ATX upgradeability.</p>
+<p class="sectlede">These are the models we build now.  Confirm current price and live stock on our eBay store.  Every build includes a full 32GB of memory, Windows 11 Pro on debloated RR Turbo, perpetual Office, a private offline AI, an 80+ Bronze supply, and standard-ATX upgradeability.</p>
 <div class="label" style="color:var(--green);margin-bottom:8px"><span class="ln-lostlake">Coffee Lake Gamer</span> — $849</div>
 <div class="tablewrap"><table class="facts">
 <tr><td>Price</td><td>$849 — current listed price (as of 2026-12-02); confirm live cart &amp; stock at the eBay listing.</td></tr>
@@ -394,25 +358,6 @@ Now paste the Renewable Revolt machine's fact sheet, add a competitor's listing 
     if(m&&h&&m.classList.contains('open')&&!m.contains(e.target)&&!h.contains(e.target))
       m.classList.remove('open');
   });
-  (function(){
-    var btn=document.getElementById('copy');
-    var pre=document.getElementById('prompt');
-    if(!btn||!pre)return;
-    btn.addEventListener('click',function(){
-      var text=pre.innerText;
-      function ok(){btn.textContent='Copied';btn.classList.add('done');setTimeout(function(){btn.textContent='Copy';btn.classList.remove('done');},1800);}
-      try{
-        navigator.clipboard.writeText(text).then(ok).catch(select);
-      }catch(e){select();}
-      function select(){
-        try{
-          var r=document.createRange();r.selectNodeContents(pre);
-          var s=window.getSelection();s.removeAllRanges();s.addRange(r);
-          btn.textContent='Select + copy';
-        }catch(_){}
-      }
-    });
-  })();
 </script>
 </body>
 </html>
