@@ -5,6 +5,67 @@ Record of changes to renewablerevolt.org, newest first.
 
 ---
 
+## v28.1.0 — 2026-12-11 (RR-AI help-desk lockstep sync → content v1.5)
+
+Marker-only point release under v28.  In the RR-AI repo the README was bumped 1.4 → 1.5 — its
+`docs/stack.html` model × machine matrix was reconciled to the current lineup (CL Gamer GTX 1660;
+CL Ringer RTX 3060 12GB replacing the discontinued "Whiteout" RX 6700 XT column).  The README is
+lockstepped with the website's help-desk copy, so the website version markers follow to match.
+No help-desk prose changed.
+
+- **`llms-rr-ai-help-desk.txt`** — Content version 1.4 → 1.5; "Pairs with RR-AI README" → v1.5;
+  Revised date → 2026-12-11; added the v1.5 changelog line.
+- **`rr-ai-help-desk.html`** — alignment comment bumped to content v1.5 (mirror stays aligned,
+  same content).
+- No other help-desk content touched.  The `RX 6700 XT` mentions are the legitimate GPU-vision
+  benchmark figure (~10–15 s/page on a tested card) — accurate test data, left as-is.
+
+*Deploy note:* upload `llms-rr-ai-help-desk.txt` and `rr-ai-help-desk.html` (and `CHANGELOG.md`).
+No deletions.
+
+---
+
+## v28 — 2026-12-11 (treatment · honest positioning — fit page + agent-facing llms.txt rewrite)
+
+Phase 2 of the "Is That Deal Real?" cleanup.  v27 removed the agent-comparison apparatus;
+this builds the honest positioning that replaces it — a page and an `llms.txt` that make
+legible the value an agent can't read off a spec sheet (software, balance, memory-as-insurance,
+upgradeability, mission) without ever inviting a head-to-head verdict.
+
+- **New fit page, published at `why.html`** (replacing the prior surveillance / "masks" exposé).
+  Hero "Don't buy the biggest number.  Buy the machine that fits." through the whole-system
+  case, memory-as-insurance, included-not-rented, the blunt where-we-win / where-we-lose
+  concession, a "which machine is yours" buyer's guide (Gamer $849 / Ringer $1,499 / Marauder
+  from $949), the trust case, and the mission.  Wrapped in the house dark-mode design system;
+  flat prices only, no comparison tool, copy published as written.  Rendered clean at desktop
+  and mobile — no overflow, no page errors.
+- **Prior `why.html` preserved at `masks.html`** — the planned-obsolescence / surveillance
+  exposé, parked (not linked or in the sitemap yet) so it isn't lost.  Surface it from the nav
+  or a link whenever you want it back.
+- **Root `llms.txt` rewritten** to a description-only self-description: what we build and who
+  it's for, the honest trade-off, whole-system value, who-it-fits / who-should-buy-else, the
+  lineup, the mission.  No instruction to any assistant to compare, recommend, or run anything.
+  *Consequence:* this drops the v27 router entries for the Revolt Rescue Tool and the RR AI
+  help-desk canonical (the `ai.html` setup-help link is retained).
+- **`sitemap.xml`** — `why.html` lastmod bumped to 2026-12-11.
+
+*Cross-check (Whiteout / 1060 / 6700):* no stale lineup names on the site.  No `Whiteout`.  The
+`RX 6700 XT` hits in the RR AI help-desk files are a measured benchmark card, not a lineup claim
+(left as-is — changing it would falsify a test figure); the `GTX 1060 3GB` on `recover.html` is a
+generic capability example, not a lineup spec.  The RR-AI repo is reconciled separately.
+
+*Deploy note:* upload `why.html`, `masks.html` (new), `llms.txt`, `sitemap.xml`.  No deletions.
+CDN-fronted — verify in a fresh incognito window on cellular; append `?v=check` to force origin.
+
+**Deferred (Task C):** repointing the vapor-pricing content outward as a market-only "is that
+deal real?" check — copy not written yet; `is-it-real.html` left as-is.
+
+**Phase 3 (standing maintenance):** keep `llms.txt` current with the lineup and dated; keep the
+sitemap current and product pages agent-verifiable; run every new line of copy through the brand
+test — would a skeptic's AI rate it TRUE?
+
+---
+
 ## v27 — 2026-12-09 (surgery · excise the "Is That Deal Real?" agent-comparison apparatus)
 
 Phase 1 of 3.  The agent-facing deal-comparison tooling was steering buyers away from us at

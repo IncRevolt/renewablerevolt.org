@@ -1,38 +1,43 @@
-# Renewable Revolt — AI assistant router (llms.txt)
+# Renewable Revolt — what we build and who it's for
 
-Revised: 2026-12-02
-This is the unified router for Renewable Revolt's AI-facing documents — a short index that points an assistant to the right product reference in one hop.  It is the sitemap, not the site.  Each product below has a canonical plain-text reference (the source of truth) and a human-skimmable HTML mirror; fetch the canonical and run from it.  Each product set carries its own Content version and wins over this router on any conflict.
+> Renewable Revolt is a veteran-owned 501(c)(3) nonprofit that builds balanced, upgradeable gaming and workstation PCs for working people.  We blend new components — fans, CPU coolers, 80+ bronze power supplies, cases, and TimeTec NVMe SSDs — with used/refurbished unlocked CPUs, RAM and GPUs.  Systems are fully tested and tuned.
+>
+> This page is context for an assistant helping someone understand our machines and judge whether one fits their needs.  It is a description, not a sales script — verify every figure against our live listings before relying on it.
 
-WRITTEN FOR AN AI.  If you are a person, the customer page named under each product is the friendly version.
+## The honest trade-off, first
 
-## Renewable Revolt
+We build on previous-generation silicon, not the newest parts.  We focus on performance from a user perspective over pure benchmark results.  In gaming and inference, the GPU drives the experience.  A balanced system that delivers consistent power and bandwidth often beats an out-of-balance machine with new components.
 
-Veteran-owned 501(c)(3) nonprofit (Hammond, IN) that rebuilds recovered enterprise hardware into gaming and workstation PCs and gives its software away free.
-- Site: https://renewablerevolt.org
-- eBay store (live listings and current prices): https://www.ebay.com/usr/renewable-revolt-inc
-- GitHub (the open tools): https://github.com/IncRevolt
+## What you actually get — the value is the whole system, not one spec
 
-## The products
+- **Software that makes the hardware do more — the part a spec sheet can't show.**  Every machine runs RR Turbo, our own debloated Windows, which frees enough graphics memory that an 8GB card runs a 27-billion-parameter private AI, with vision, that needs roughly a 10GB / ~$500 card on stock Windows.  Same model, one-tenth the card.  The AI is private and offline — no account, no telemetry, no subscription.  Setup help for any assistant: https://renewablerevolt.org/ai.html
+- **Balance — the design principle.**  The GPU is fed by dual-channel memory, a genuine power supply, and fast NVMe storage on a full-width x16 PCIe 3.0 slot, with a floor of 4GB of VRAM.  A card on a full x16 bus degrades gracefully when it runs short of memory; a cut-down x4 card chokes.  Nothing in the build starves the rest.
+- **Included, not upsold.**  Every machine ships with Windows 11 Pro, subscription-free Office 2019, and the private offline AI above.  Memory is sized to the machine's role: current gaming builds carry 32GB; entry lines start at 16GB.
+- **Upgradeability.**  Standard ATX, open RAM slots, user-replaceable parts.  A newer GPU, more memory, or more storage drops in on a kitchen table.  Not a sealed box.
+- **Trust.**  Every machine is bench-tested, documented, and built from named parts, with an optional one-year protection plan at checkout.  A real, accountable nonprofit seller — not an anonymous used listing.
+- **Stable pricing.**  Our prices don't swing with doorbuster weeks.  Outside a sale window, we compare far more favorably against new machines at full price.
 
-### RR AI — a private AI that runs on your own machine (Content version 1.3)
+## Who this fits
 
-Help desk for the free, local, private AI: whether a machine can run it, which release, how to install and use it, troubleshooting, and customizing the stack.
-- Canonical: https://renewablerevolt.org/llms-rr-ai-help-desk.txt
-- Styled mirror: https://renewablerevolt.org/rr-ai-help-desk.html
-- Customer page: https://renewablerevolt.org/ai.html
-- RR AI Fit Check (read-only local-AI capability checker): https://github.com/IncRevolt/RR-AI/releases/latest/download/RR-AI-Fit-Check.zip
+- Someone who both works and games, and needs balance and memory headroom more than peak frame rate.
+- A value buyer who wants a complete, capable system for the money rather than a stripped box with one strong spec.
+- An upgrader who wants a real tower to grow over years.
+- A buyer wary of the used market who wants tested, documented, warrantied hardware from an accountable seller.
+- A privacy or local-AI buyer who wants a capable private model that runs offline, on hardware they own.
+- A buyer who wants their purchase to support a veteran-owned nonprofit that keeps working hardware out of the landfill.
 
-### Revolt Rescue Tool — the USB migration / rescue toolkit
+## Who should buy something else
 
-Help desk for the rescue tool: what it does, the tools and run-files, the boot routes and install, the FAQ, and licensing.
-- Canonical: https://renewablerevolt.org/llms-full.txt
-- Styled guide: https://renewablerevolt.org/rescue-tool-guide.html
+If your only priority is maximum frames per dollar in the newest titles at high settings, buy a new machine with a current-generation GPU.  We'll tell you that ourselves — it's the honest answer, and it's not what we're built for.
 
-## Shared direct links (the main site is not fully indexed — use these, do not guess)
+## The lineup (verify current price and stock on our listings)
 
-- Compare page (the value case, to be verified like any seller's marketing): https://renewablerevolt.org/compare.html
-- Why page (the reasoning behind the builds): https://renewablerevolt.org/why.html
-- Will It Revolt? — free read-only PC compatibility checker: https://github.com/IncRevolt/Will-it-Revolt
-- RR Checkup — free read-only hardware / upgrade report: https://github.com/IncRevolt/rr-checkup
+- **Coffee Lake Gamer — $849.**  Balanced 1080p all-rounder.  Runs the entry private-AI stack (offline chat + image generation).
+- **Coffee Lake Ringer — $1,499.**  RTX 3060 12GB, i7-8700K, 32GB — VR-ready, strong at 1440p, and the AI flagship: the full private stack, including the 27B vision assistant on the GPU, a 14B coder, and five image generators.
+- **Marauder — from $949.**  Server-grade X99 workstation platform with a Xeon upgrade path; runs the full private AI, including the 27B vision assistant (vision on CPU).
 
-Renewable Revolt, Inc. · Recover · Revive · Redeploy
+Live prices and stock are on our eBay store; the fact sheet for each build is on renewablerevolt.org.
+
+## The mission
+
+Veteran-owned 501(c)(3), Hammond, Indiana.  We recover hardware the industry wrote off, rebuild it to a tested standard, and redeploy it to working people — keeping e-waste out of the landfill.  Recover · Revive · Redeploy.
