@@ -3,8 +3,8 @@
 *The complete, self-contained reference an AI assistant reads to answer any question about RR AI.  This is the plain-text companion to the agent help-desk page at renewablerevolt.org/rr-ai-help-desk.html.  (Hosted filename: llms-rr-ai-help-desk.txt.)*
 
 **Product:** RR AI, by Renewable Revolt, Inc.
-**Content version:** 1.4 · **Revised:** 2026-12-02
-**Pairs with:** RR-AI README v1.4.
+**Content version:** 1.5 · **Revised:** 2026-12-11
+**Pairs with:** RR-AI README v1.5.
 **LOCKSTEP:** this guide and the RR-AI README are a matched pair and must carry the same content version.  Change one, change the other, and bump both.  If their version lines differ, they have drifted — reconcile before relying on either.
 **Scope:** this is the public help-desk guide.  It covers what RR AI is, which release a machine runs, how to install it, how to use it, how to add your own models, and how to troubleshoot.  It does not cover how the model payloads are built (that is intentionally not published).
 **Canonical source:** for customer-facing help, this document wins over any older or shorter copy.
@@ -270,6 +270,7 @@ Because open-source AI should belong to everyone, not only the people who can af
 
 ## Changelog
 
+- **v1.5 (2026-12-11):** lockstep sync with README v1.5 — the RR-AI `stack.html` matrix was reconciled to the current lineup (CL Gamer GTX 1660; CL Ringer RTX 3060 replacing the discontinued Whiteout).  No help-desk content change.
 - **v1.4 (2026-12-02):** corrected the launcher guidance across the set.  The public release ships **Vulkan launchers only**, one per tier (`RR-AI-4GB/8GB/12GB.bat`), and they run on any modern GPU — so you pick by VRAM, not brand.  Removed the "AMD → Vulkan, NVIDIA → CUDA" routing, which pointed NVIDIA owners at a CUDA file that isn't in the public release (CUDA-tuned builds are kept in-house).  Added the NVIDIA note (Vulkan runs great on NVIDIA; CUDA has a slight speed edge; Vulkan is universal).  Surfaced by the six-agent help-desk test.  Also filled the §11 Fit Check URL (github.com/IncRevolt/RR-AI/releases/tag/v1.0).  Pairs with README v1.4.
 - **v1.3 (2026-12-02):** filled the §6 accuracy benchmark (Bonsai 2 27B vs. Qwen 30B MoE on an 8 GB card, graded by Opus 4.8 — comparable accuracy, Bonsai faster, MoE spills to system RAM); added the RX 6700 XT GPU-vision figure (~10–15 s/page) in §6; added the interface FAQ (lean web UI chosen over Open WebUI to free ~500 MB VRAM for context) in §8 and the matching note in §9.  Pairs with README v1.3 (README body unchanged this version; marker moved to keep the pair equal).  *Remaining placeholder: Fit Check repo/release URL (§11).*
 - **v1.2 (2026-12-01):** stock-Windows recalibration — the standard-Windows VRAM figures are now stated as high-confidence *estimates* (tested on RR Turbo, not stock Windows or high-end cards), with the guarantee on RR Turbo and a "download and see" posture (§0, §4).  Pairs with README v1.2.  Hosted as `llms-rr-ai-help-desk.txt` (per the shared-site naming convention; `llms-full.txt` remains the Rescue Tool's).
