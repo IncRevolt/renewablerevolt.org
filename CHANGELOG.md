@@ -5,6 +5,26 @@ Record of changes to renewablerevolt.org, newest first.
 
 ---
 
+## v28.1.1 — 2026-12-18 (Coffee Lake Ringer — real build photo + cooler spec)
+
+Point release under v28.  Two product-accuracy updates to the Coffee Lake Ringer on `index.html`:
+
+- **Real build photo.**  Replaced the Ringer's "picture coming soon" placeholder (which pointed at
+  `gamer-build.jpg`) with its actual build photo at `img/photo/ringer-build.jpg` — same
+  `.machine-photo` treatment and "representative photo" caption as the Gamer and Marauder.  EXIF
+  stripped on the way in.
+- **CPU cooler.**  Ringer cooling spec updated from the generic "Real cooling — quiet, sustained"
+  to **Thermalright Peerless Assassin — quiet, sustained** (the dual-tower in the photo).  The
+  Gamer keeps its Thermalright Assassin King.
+
+No other pages touched — the Ringer's cooler isn't specified on compare.html, is-it-real.html,
+why.html, or llms.txt, so there's nothing to reconcile there.
+
+*Deploy note:* upload `index.html`, the new `img/photo/ringer-build.jpg`, and `CHANGELOG.md`.
+No deletions.
+
+---
+
 ## v28.1.0 — 2026-12-11 (RR-AI help-desk lockstep sync → content v1.5)
 
 Marker-only point release under v28.  In the RR-AI repo the README was bumped 1.4 → 1.5 — its
