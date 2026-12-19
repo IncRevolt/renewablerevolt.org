@@ -1,7 +1,40 @@
 # Renewable Revolt — Site Changelog
 
 Record of changes to renewablerevolt.org, newest first.
-**Current release:** v27.0.0 — as of v27 this site uses Semantic Versioning (GitHub Release tag `v27.0.0`).  The history below runs back to v10.
+**Current release:** v28.2.0 — this site uses Semantic Versioning, adopted at v27 (GitHub Release tag `v27.0.0`).  The history below runs back to v10.
+
+---
+
+## v28.2.0 — 2026-12-19 (brand: "Offline" → "Open" on positioning labels · Ringer cooler on compare sheet)
+
+The brand trio is now **Private · Open · No Subscriptions** brand-wide — "Open" replaces "Offline"
+because it holds regardless of connectivity (FOSS stack, open models, open license, no lock-in) and
+survives the planned web-access rev, where "Offline" would contradict it.  This rev applies that
+decision to the site's **positioning labels only**; factual "offline / no internet" capability copy
+is left as-is, queued for rescoping with the web-access rev.  A site-wide sweep confirmed the
+handoff inventory was complete (five title-case "Offline" usages).
+
+**Standing rule learned here:** keep "Open" away from "AI" — "Open AI" reads as "OpenAI."  Where a
+label would pair the word with "AI," use "Local," or drop the adjective, instead of "Open."
+
+- **Changed:**
+  - `rr-ai.html` eyebrow trio: `Free · Offline · No Account` → `Free · Open · No Account` (direct
+    sibling of the RR-AI tagpill; no "AI" adjacent).
+  - `rr-ai.html` `<title>`: dropped the trailing tag — "…Your Own Private AI, Offline" → "…Your Own
+    Private AI" (cleaner than "Private AI, Open," and keeps "Open" clear of "AI").
+  - `compare.html` link label: "The Marauder's Offline AI Stack" → "The Marauder's **Local** AI
+    Stack" (NOT "Open" — "Open AI Stack" collides with "OpenAI").
+- **Left as-is (factual capability — queued for the web-access rev):**
+  - `ai.html` stat "Offline / works with no internet at all" (literal).
+  - `mission.html` spec tag "27B + Vision, Offline" (capability spec).
+  - All lowercase prose "offline" (index.html, llms.txt, rr-turbo.html, why.html, rr-ai.html).
+
+- **`compare.html`** — named the Coffee Lake Ringer's **Thermalright Peerless Assassin** cooler in
+  its write-up (the Ringer has no spec grid on this page, so it was added to the prose, tied to the
+  hotter i7-8700K vs the Gamer's i5).  Consistent with the Ringer spec set on `index.html` in v28.1.1.
+- **`CHANGELOG.md`** — bumped the stale "Current release" pointer from v27.0.0 to v28.2.0.
+
+*Deploy note:* upload `rr-ai.html`, `compare.html`, and `CHANGELOG.md`.  No deletions.
 
 ---
 
