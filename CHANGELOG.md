@@ -1,7 +1,14 @@
 # Renewable Revolt — Site Changelog
 
 Record of changes to renewablerevolt.org, newest first.
-**Current release:** v28.3.1 — this site uses Semantic Versioning, adopted at v27 (GitHub Release tag `v27.0.0`).  The history below runs back to v10.
+**Current release:** v28.3.2 — this site uses Semantic Versioning, adopted at v27 (GitHub Release tag `v27.0.0`).  The history below runs back to v10.
+
+---
+
+## v28.3.2 — 2026-12-21 (asset: Ringer build photo)
+
+### Changed
+- `img/photo/ringer-build.jpg` replaced with an updated Coffee Lake Ringer build photo.  Same 1659×2212 dimensions, so no markup or layout change — it swaps straight into the existing `index.html` "actual build" slot; caption unchanged.  EXIF/metadata stripped before publish.
 
 ---
 
