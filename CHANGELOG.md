@@ -1,7 +1,52 @@
 # Renewable Revolt — Site Changelog
 
 Record of changes to renewablerevolt.org, newest first.
-**Current release:** v28.2.0 — this site uses Semantic Versioning, adopted at v27 (GitHub Release tag `v27.0.0`).  The history below runs back to v10.
+**Current release:** v28.3.1 — this site uses Semantic Versioning, adopted at v27 (GitHub Release tag `v27.0.0`).  The history below runs back to v10.
+
+---
+
+## v28.3.1 — 2026-12-21 (correction: open-vs-closed export-control claim)
+
+Patch over v28.3.0, applied before first publish.  v28.3.0 was never deployed; v28.3.1 is the published release.
+
+### Fixed
+- **`open-vs-closed.html` — the "earlier attempt to control open weights" source.**  v28.3.0 described the 2025 federal framework (BIS "AI Diffusion Rule," Jan 2025) as moving to control the export of *open* model weights.  Primary sources show the reverse: the rule imposed the first-ever U.S. export controls on model weights of certain advanced *closed-weight* models (new ECCN 4E091) and **expressly exempted open-weight models**, before it was rescinded (non-enforcement announced May 13, 2025; ECCN 4E091 formally removed by the Nov 16, 2026 rule).  Reframed to state this accurately — weights can be treated as a controllable export, but open weights were carved out — and the section heading changed from "control open weights" to "control model weights."  No other claim on the page changed; the TRACE Act and AI Action Plan / executive-order items were verified accurate as written.
+
+---
+
+## v28.3.0 — 2026-12-20 (new: premium remote tier · AI stack page · open-vs-closed sources · site-wide nav)
+
+Shipping the first "AI subscription replacement" tier and the pages to match, plus the open-vs-closed
+positioning — and wiring all three new pages into the nav.
+
+- **New `/stack.html`** — the model x machine matrix (from the RR-AI repo's stack.html), integrated
+  into the site (nav, footer, house tokens), offline-framed (core product), version-stamped
+  `content v1.0.2` for lockstep with the RR-AI repo.  Tagpill "Private · Open · No Subscriptions."
+- **New `/remote.html`** — the premium remote service ("reach your AI from your phone").  Sealed-tunnel
+  framing, the "an account isn't a toll — it's the lock on your own door" needle, per-configuration
+  eligibility (>8GB VRAM or a co-processor).  No vendor names.
+- **New `/open-vs-closed.html`** — a sourced explainer of where U.S. law stands on getting and running
+  open models, by status (in force · policy · introduced · reported).  Frames the fight as open vs
+  closed / ownable vs rented — not geopolitics.  Names only the open-vs-closed proposals (the
+  ID-check-to-download bill); no named people, no Chinese-vs-American framing.  (Repurposed from the
+  earlier Chinese-model-risk draft, per direction: that geopolitical angle is out of scope.)
+- **`why.html`** — "Our Position" de-geopoliticized: open-vs-closed thesis kept, Chinese-vs-American
+  framing and the American-base note removed; links to `open-vs-closed.html`.
+- **`ai.html`** — contextual links to the stack + premium remote pages.
+- **Site-wide nav** — `AI Stack`, `Remote Access`, `Open vs Closed` added to the "More" dropdown and
+  mobile menu across all 20 nav pages.
+
+**Messaging discipline:** "offline" is the ship state, not the hook; "Open" never beside "AI"; remote
+content kept out of the core/stack framing (stack: "never leaves the box"; remote: "sealed tunnel
+between your own devices"); geopolitics kept off the site — the focus is open vs closed.
+
+**GitHub handoff included** (`RR-AI-Repo-Handoff-v28.3.0.md`): the RR-AI repo must also be updated —
+stack.html version stamp + lockstep to v1.0.2, offline = ship-state, no remote content, no vendor
+names, "Open" rule, tagline consistency.
+
+*Deploy note:* this rev touches every nav page.  Upload the 3 new pages plus all 17 other nav pages
+(nav-only change) and `CHANGELOG.md`.  No deletions.  (The earlier `ai-model-risk.html` draft was never
+deployed and is superseded by `open-vs-closed.html` — do not upload it.)
 
 ---
 
